@@ -1,3 +1,4 @@
 langchain/.env
 langchain_agents/.env
 langgraph/.env
+RAG/.env

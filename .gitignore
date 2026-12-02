@@ -2,3 +2,4 @@ langchain/.env
 langchain_agents/.env
 langgraph/.env
 RAG/.env
+vector_less_RAG/.env
